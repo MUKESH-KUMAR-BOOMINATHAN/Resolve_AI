@@ -4,6 +4,7 @@
 
 import os
 import json
+from functools import lru_cache
 
 from dotenv import load_dotenv
 from google import genai
@@ -12,25 +13,18 @@ from google import genai
 # ==================================================
 # LOAD ENVIRONMENT
 # ==================================================
+@lru_cache(maxsize=1)
+def get_gemini_client():
+    load_dotenv()
 
-load_dotenv()
+    api_key = os.getenv("GEMINI_API_KEY")
 
-api_key = os.getenv("GEMINI_API_KEY")
+    if not api_key:
+        raise ValueError(
+            "GEMINI_API_KEY not found in .env"
+        )
 
-if not api_key:
-    raise ValueError(
-        "GEMINI_API_KEY not found in .env"
-    )
-
-
-# ==================================================
-# GEMINI CLIENT
-# ==================================================
-
-client = genai.Client(
-    api_key=api_key
-)
-
+    return genai.Client(api_key=api_key)
 
 # ==================================================
 # VALID VALUES
@@ -760,6 +754,7 @@ Do not add extra fields.
 
 
     try:
+        client = get_gemini_client()
 
         response = client.models.generate_content(
 

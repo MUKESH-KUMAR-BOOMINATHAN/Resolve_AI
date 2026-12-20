@@ -1,0 +1,126 @@
+{
+    "summary": {
+        "total_incidents": 10,
+        "llm_responses": 8,
+        "fallback_responses": 2,
+        "errors": 0,
+        "category_accuracy_percent": 100.0,
+        "priority_accuracy_percent": 100.0,
+        "joint_accuracy_percent": 100.0,
+        "end_to_end_llm_joint_success_percent": 80.0,
+        "fallback_rate_percent": 20.0,
+        "average_latency_seconds": 26.38
+    },
+    "results": [
+        {
+            "id": "INC-001",
+            "expected_category": "Network",
+            "predicted_category": "Network",
+            "expected_priority": "Critical",
+            "predicted_priority": "Critical",
+            "category_correct": true,
+            "priority_correct": true,
+            "source": "gemini",
+            "latency_seconds": 22.07
+        },
+        {
+            "id": "INC-002",
+            "expected_category": "Account Access",
+            "predicted_category": "Account Access",
+            "expected_priority": "Low",
+            "predicted_priority": "Low",
+            "category_correct": true,
+            "priority_correct": true,
+            "source": "gemini",
+            "latency_seconds": 21.78
+        },
+        {
+            "id": "INC-003",
+            "expected_category": "Database",
+            "predicted_category": "Database",
+            "expected_priority": "Critical",
+            "predicted_priority": "Critical",
+            "category_correct": true,
+            "priority_correct": true,
+            "source": "gemini",
+            "latency_seconds": 29.96
+        },
+        {
+            "id": "INC-004",
+            "expected_category": "Email",
+            "predicted_category": "Email",
+            "expected_priority": "High",
+            "predicted_priority": "Medium",
+            "category_correct": true,
+            "priority_correct": false,
+            "source": "fallback",
+            "latency_seconds": 0.38
+        },
+        {
+            "id": "INC-005",
+            "expected_category": "System Performance",
+            "predicted_category": "System Performance",
+            "expected_priority": "Medium",
+            "predicted_priority": "Medium",
+            "category_correct": true,
+            "priority_correct": true,
+            "source": "gemini",
+            "latency_seconds": 114.14
+        },
+        {
+            "id": "INC-006",
+            "expected_category": "Hardware",
+            "predicted_category": "Hardware",
+            "expected_priority": "Low",
+            "predicted_priority": "Low",
+            "category_correct": true,
+            "priority_correct": true,
+            "source": "gemini",
+            "latency_seconds": 20.64
+        },
+        {
+            "id": "INC-007",
+            "expected_category": "Security",
+            "predicted_category": "Application",
+            "expected_priority": "Critical",
+            "predicted_priority": "High",
+            "category_correct": false,
+            "priority_correct": false,
+            "source": "fallback",
+            "latency_seconds": 1.09
+        },
+        {
+            "id": "INC-008",
+            "expected_category": "Application",
+            "predicted_category": "Application",
+            "expected_priority": "High",
+            "predicted_priority": "High",
+            "category_correct": true,
+            "priority_correct": true,
+            "source": "gemini",
+            "latency_seconds": 20.63
+        },
+        {
+            "id": "INC-009",
+            "expected_category": "Operating System",
+            "predicted_category": "Operating System",
+            "expected_priority": "Medium",
+            "predicted_priority": "Medium",
+            "category_correct": true,
+            "priority_correct": true,
+            "source": "gemini",
+            "latency_seconds": 15.11
+        },
+        {
+            "id": "INC-010",
+            "expected_category": "Software",
+            "predicted_category": "Software",
+            "expected_priority": "Low",
+            "predicted_priority": "Low",
+            "category_correct": true,
+            "priority_correct": true,
+            "source": "gemini",
+            "latency_seconds": 18.01
+        }
+    ]
+}

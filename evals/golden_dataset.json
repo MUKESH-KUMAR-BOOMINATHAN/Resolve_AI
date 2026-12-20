@@ -1,0 +1,72 @@
+[
+    {
+        "id": "INC-001",
+        "title": "Company-wide network outage",
+        "description": "All employees are unable to access the corporate network. Business operations have completely stopped.",
+        "expected_category": "Network",
+        "expected_priority": "Critical"
+    },
+    {
+        "id": "INC-002",
+        "title": "Password reset request",
+        "description": "One employee forgot their password. No urgent work is blocked.",
+        "expected_category": "Account Access",
+        "expected_priority": "Low"
+    },
+    {
+        "id": "INC-003",
+        "title": "Production database unavailable",
+        "description": "The primary production database is down. All customer transactions have stopped.",
+        "expected_category": "Database",
+        "expected_priority": "Critical"
+    },
+    {
+        "id": "INC-004",
+        "title": "Outlook email delivery failure",
+        "description": "Multiple employees cannot send or receive business emails. Other services remain operational.",
+        "expected_category": "Email",
+        "expected_priority": "High"
+    },
+    {
+        "id": "INC-005",
+        "title": "Slow workstation",
+        "description": "One employee reports slow application loading and high CPU usage but can continue working.",
+        "expected_category": "System Performance",
+        "expected_priority": "Medium"
+    },
+    {
+        "id": "INC-006",
+        "title": "Broken spare monitor",
+        "description": "A spare office monitor is not displaying anything. No employee work is affected.",
+        "expected_category": "Hardware",
+        "expected_priority": "Low"
+    },
+    {
+        "id": "INC-007",
+        "title": "Active ransomware infection",
+        "description": "Ransomware is actively encrypting files across multiple production servers.",
+        "expected_category": "Security",
+        "expected_priority": "Critical"
+    },
+    {
+        "id": "INC-008",
+        "title": "Internal application crashing",
+        "description": "The internal payroll application crashes for multiple HR employees, blocking payroll processing.",
+        "expected_category": "Application",
+        "expected_priority": "High"
+    },
+    {
+        "id": "INC-009",
+        "title": "Windows boot failure",
+        "description": "One employee's Windows workstation fails to boot. A temporary replacement is available.",
+        "expected_category": "Operating System",
+        "expected_priority": "Medium"
+    },
+    {
+        "id": "INC-010",
+        "title": "PDF reader installation request",
+        "description": "An employee requests installation of a PDF reader for non-urgent future work.",
+        "expected_category": "Software",
+        "expected_priority": "Low"
+    }
+]
